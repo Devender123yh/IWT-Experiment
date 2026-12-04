@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An accessible student portal for college courses, notices, and student support.">
+    <title>Accessible Student Portal</title>
+</head>
+
+<body>
+
+    <header id="top">
+        <center><h1>MY CAMPUS - Student Portal</h1></center>
+
+       <center> <p ><b>Welcome to your academic information centre.</b></p></center>
+        <center>
+        <img src="CU_logo.png"
+             alt="My Campus college logo"
+             width="500"
+             height="350">
+             </center>
+
+    </header>
+
+    <hr>
+
+    <nav aria-label="Main navigation">
+        <h2>Navigation Menu</h2>
+
+        <a href="#main-content">Skip to Main Content</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#library">Library</a> |
+        <a href="#registration">Registration</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main id="main-content">
+
+        <section id="welcome">
+            <h2>Student Dashboard</h2>
+
+            <p>
+                This portal helps students access academic information,
+                read college announcements, explore library resources,
+                and contact student support.
+            </p>
+
+            <h3>Student Information</h3>
+
+            <p><strong>Student Name:</strong> Your Name</p>
+            <p><strong>Department:</strong> Computer Science Engineering</p>
+            <p><strong>Semester:</strong> First Semester</p>
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <p>Explore the subjects offered in the current semester.</p>
+
+            <table border="1" cellpadding="8">
+                <caption>Semester Course Details</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Course Name</th>
+                        <th scope="col">Course Code</th>
+                        <th scope="col">Credits</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Programming in C</td>
+                        <td>CS101</td>
+                        <td>4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>MA101</td>
+                        <td>4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Web Development</td>
+                        <td>CS102</td>
+                        <td>3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="notices">
+            <h2>College Notices</h2>
+
+            <article>
+                <h3>Examination Preparation</h3>
+                <p>
+                    Students should revise their lecture notes and
+                    complete their practical assignments before exams.
+                </p>
+            </article>
+
+            <article>
+                <h3>Technical Workshop</h3>
+                <p>
+                    Students interested in programming can participate
+                    in technical learning activities organised by the college.
+                </p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="library">
+            <h2>Library Resources</h2>
+
+            <p>Students can use the following resources for learning.</p>
+
+            <ul>
+                <li>Programming textbooks</li>
+                <li>Digital learning materials</li>
+                <li>Previous examination papers</li>
+                <li>Computer science reference books</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <p>
+                Fill in the required information to register your details.
+                Fields marked as required must be completed.
+            </p>
+
+            <form action="#" method="get">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="fullname">Full Name (required):</label>
+                        <input type="text"
+                               id="fullname"
+                               name="fullname"
+                               autocomplete="name"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address (required):</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               autocomplete="email"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="roll">Student Roll Number:</label>
+                        <input type="text"
+                               id="roll"
+                               name="roll"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="course">Select Your Course:</label>
+
+                        <select id="course" name="course" required>
+                            <option value="">Choose a course</option>
+                            <option value="cse">Computer Science</option>
+                            <option value="it">Information Technology</option>
+                            <option value="ece">Electronics Engineering</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <span>Preferred Learning Mode:</span>
+                    </p>
+
+                    <input type="radio"
+                           id="offline"
+                           name="learning"
+                           value="offline"
+                           required>
+                    <label for="offline">Offline</label>
+
+                    <input type="radio"
+                           id="online"
+                           name="learning"
+                           value="online">
+                    <label for="online">Online</label>
+
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit Registration</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+
+            <p>Share your suggestions to help improve the student portal.</p>
+
+            <form action="#" method="get">
+
+                <fieldset>
+                    <legend>Feedback Details</legend>
+
+                    <p>
+                        <label for="rating">Rate Your Experience:</label>
+
+                        <select id="rating" name="rating" required>
+                            <option value="">Select a rating</option>
+                            <option value="excellent">Excellent</option>
+                            <option value="good">Good</option>
+                            <option value="average">Average</option>
+                            <option value="poor">Needs Improvement</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="comments">Your Suggestions:</label>
+                    </p>
+
+                    <textarea id="comments"
+                              name="comments"
+                              rows="5"
+                              cols="40"
+                              placeholder="Write your feedback here..."
+                              required></textarea>
+
+                    <p>
+                        <button type="submit">Submit Feedback</button>
+                        <button type="reset">Clear Feedback</button>
+                    </p>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <aside>
+            <h2>Accessibility Tips</h2>
+
+            <ul>
+                <li>Use the Tab key to move between links and form controls.</li>
+                <li>Press Enter to open a focused link or activate a button.</li>
+                <li>Read the labels before filling in form fields.</li>
+                <li>Use the navigation menu to jump directly to a section.</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <h2>Student Support</h2>
+
+        <p>
+            Email:
+            <a href="mailto:support@example.com">
+                Contact Student Support
+            </a>
+        </p>
+
+        <p>
+            <a href="#top">Return to Top of Page</a>
+        </p>
+
+       
+    </footer>
+
+</body>
+</html>

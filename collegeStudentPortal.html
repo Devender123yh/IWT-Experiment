@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Dashboard</title>
+</head>
+
+<body>
+
+    <header>
+       <center> <h1>CHITKARA UNIVERSITY| Student Dashboard</h1></center>
+        <center><p>Academic Portal - Session 2026-27</p></center>
+        <hr>
+    </header>
+
+    
+    <nav>
+      <center>
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#academic">Academic Progress</a> |
+        <a href="#attendance">Attendance</a> |
+        <a href="#assignments">Assignments</a> |
+        <a href="#exams">Exam Schedule</a> |
+        <a href="#help">Student Helpdesk</a>
+        </center>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        
+        <section id="dashboard">
+            <h2>Student Overview</h2>
+
+            <p><strong>Student Name:</strong> Devender Khillan</p>
+            <p><strong>Department:</strong> Computer Science Engineering</p>
+            <p><strong>Semester:</strong> First Semester</p>
+            <p><strong>Academic Session:</strong> 2026-2027</p>
+
+            <h3>Quick Actions</h3>
+
+            <button type="button"
+                onclick="location.href='#assignments'">
+                View Assignments
+            </button>
+
+            <button type="button"
+                onclick="location.href='#exams'">
+                Check Exam Schedule
+            </button>
+
+            <button type="button"
+                onclick="location.href='#help'">
+                Raise a Query
+            </button>
+        </section>
+
+        <hr>
+
+        
+        <section id="academic">
+            <h2>Academic Progress</h2>
+
+            <table border="1" cellpadding="10">
+                <caption><strong>Current Semester Subjects</strong></caption>
+
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Subject Code</th>
+                        <th>Credits</th>
+                        
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Structured Programming in C</td>
+                        <td>CS101</td>
+                        <td>4</td>
+                        
+                    </tr>
+
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>MA101</td>
+                        <td>4</td>
+                       
+                    </tr>
+
+                    <tr>
+                        <td>Introduction to web technology</td>
+                        <td>CS102</td>
+                        <td>4</td>
+                        
+                    </tr>
+
+                    <tr>
+                        <td>Fundamentals of Computer science </td>
+                        <td>CS103</td>
+                        <td>4</td>
+                       
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                <strong>Study Tip:</strong>
+                Revise your notes regularly and complete practical work
+                before the submission deadline.
+            </p>
+        </section>
+
+        <hr>
+
+        
+        <section id="attendance">
+            <h2>Attendance Record</h2>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Subject</th>
+                    <th>Classes Attended</th>
+                    <th>Total Classes</th>
+                    <th>Attendance</th>
+                </tr>
+
+                <tr>
+                    <td>Structured Programming in C</td>
+                    <td>18</td>
+                    <td>20</td>
+                    <td>90%</td>
+                </tr>
+
+                <tr>
+                    <td>Mathematics</td>
+                    <td>16</td>
+                    <td>20</td>
+                    <td>80%</td>
+                </tr>
+
+                <tr>
+                    <td>Introduction to web technology</td>
+                    <td>17</td>
+                    <td>20</td>
+                    <td>85%</td>
+                </tr>
+
+                <tr>
+                  <td>Fundamental Of Computer Sciencee</td>
+                  <td>16</td>
+                  <td>20</td>
+                  <td>80%</td>
+                </tr>
+            </table>
+
+            <p>
+                Note: These attendance figures are sample data.
+                Check your official college records for actual attendance.
+            </p>
+        </section>
+
+        <hr>
+
+        
+        <section id="assignments">
+            <h2>Assignment Tracker</h2>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Assignment</th>
+                    <th>Subject</th>
+                    <th>Deadline</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Basic C Programs</td>
+                    <td>Structured Programming in C</td>
+                    <td>25 October 2026</td>
+                    <td>Pending</td>
+                </tr>
+
+                <tr>
+                    <td>HTML Course Webpage</td>
+                    <td>Introduction to web technology</td>
+                    <td>28 October 2026</td>
+                    <td>In Progress</td>
+                </tr>
+
+                <tr>
+                    <td>Maths Practice Sheet</td>
+                    <td>Mathematics</td>
+                    <td>30 October 2026</td>
+                    <td>Pending</td>
+                </tr>
+            </table>
+
+            <p>
+                <strong>Reminder:</strong>
+                Submit assignments before their respective deadlines.
+            </p>
+
+            <button type="button"
+                onclick="alert('Please check your college LMS for submission.')">
+                Submission Instructions
+            </button>
+        </section>
+
+        <hr>
+
+        
+        <section id="exams">
+            <h2>Upcoming Examination Schedule</h2>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Date</th>
+                    <th>Subject</th>
+                    <th>Examination</th>
+                    <th>Preparation</th>
+                </tr>
+
+                <tr>
+                    <td>05 November 2026</td>
+                    <td>Structured Programming in C</td>
+                    <td>Internal Test</td>
+                    <td>Revise loops and operators</td>
+                </tr>
+
+                <tr>
+                    <td>08 November 2026</td>
+                    <td>Mathematics</td>
+                    <td>Internal Test</td>
+                    <td>Practice numerical problems</td>
+                </tr>
+
+                <tr>
+                    <td>11 November 2026</td>
+                    <td>Introduction to web technology</td>
+                    <td>Practical Test</td>
+                    <td>Practice HTML tags and forms</td>
+                </tr>
+                <tr>
+                  <td>16 November 2026</td>
+                  <td>Fundamental of Computer Science</td>
+                  <td>practical test</td>
+                  <td>Linux Command,Basic of computer</td>
+                </tr>
+            </table>
+
+            <p>
+                These dates are examples for the webpage.
+                Refer to your official examination timetable.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Student Helpdesk -->
+        <section id="help">
+            <h2>Student Helpdesk</h2>
+
+            <p>
+                Facing an academic issue? Submit your query below.
+            </p>
+
+            <form action="#" method="get">
+
+                <fieldset>
+                    <legend>Query Details</legend>
+
+                    <label for="studentName">Student Name:</label>
+                    <input type="text" id="studentName"
+                        name="studentName" required>
+                    <br><br>
+
+                    <label for="studentEmail">College Email:</label>
+                    <input type="email" id="studentEmail"
+                        name="studentEmail" required>
+                    <br><br>
+
+                    <label for="category">Query Category:</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="academic">Academic Issue</option>
+                        <option value="attendance">Attendance Issue</option>
+                        <option value="examination">Examination Issue</option>
+                        <option value="technical">Technical Support</option>
+                    </select>
+                    <br><br>
+
+                    <label for="priority">Priority:</label>
+                    <input type="radio" name="priority"
+                        value="normal" id="normal" required>
+                    <label for="normal">Normal</label>
+
+                    <input type="radio" name="priority"
+                        value="urgent" id="urgent">
+                    <label for="urgent">Urgent</label>
+                    <br><br>
+
+                    <label for="query">Describe Your Query:</label>
+                    <br>
+                    <textarea id="query" name="query"
+                        rows="5" cols="45"
+                        placeholder="Explain your issue here..."
+                        required minlength="10"></textarea>
+                    <br><br>
+
+                    <button type="submit">Submit Query</button>
+                    <button type="reset">Clear Form</button>
+
+                </fieldset>
+
+            </form>
+
+            <p>
+                <strong>Feedback Message:</strong>
+                Thank you for using the student helpdesk.
+                Please keep your query details ready for follow-up.
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+    ```html
+<hr>
+
+<section id="library">
+    <h2>Library Resources</h2>
+    <p>Access useful learning resources for your semester.</p>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Resource</th>
+            <th>Purpose</th>
+            <th>Availability</th>
+        </tr>
+        <tr>
+            <td>Programming Books</td>
+            <td>Learn C programming and problem-solving</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>Digital Library</td>
+            <td>Access online study materials</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>Previous Question Papers</td>
+            <td>Prepare for internal examinations</td>
+            <td>Available</td>
+        </tr>
+    </table>
+</section>
+
+<hr>
+
+    <footer>
+        <h3>Chitkara University Support page</h3>
+        <p>Email: support@mycampus.example</p>
+        <p>Office Hours: Monday to Friday, 9 AM to 5 PM</p>
+        
+    </footer>
+
+</body>
+</html>
