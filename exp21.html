@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Beats | College Fest</title>
+<style>
+* { box-sizing: border-box; }
+@page {
+    size: A4 portrait;
+    margin: 0;
+}
+:root {
+    --dark: #151022;
+    --panel: #241831;
+    --purple: #38204c;
+    --pink: #ff66b2;
+    --light: #e2d4ee;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: #ddd;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.page {
+    width: 210mm;
+    height: 297mm;
+    margin: auto;
+    padding: 9mm;
+    background: var(--dark);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow: hidden;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #4b365e;
+    padding-bottom: 12px;
+}
+.logo {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+.logo span { color: var(--pink); }
+nav {
+    display: flex;
+    gap: 18px;
+}
+nav a {
+    color: var(--light);
+    text-decoration: none;
+    font-size: 11px;
+}
+nav a:hover { color: var(--pink); }
+.hero {
+    height: 240px;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: var(--purple);
+}
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-content {
+    position: absolute;
+    inset: 0;
+    padding: 25px;
+    background: linear-gradient(90deg, #151022ee, #15102222);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.eyebrow {
+    color: #ff91ca;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.05;
+    margin: 12px 0;
+    font-weight: 900;
+}
+.hero p {
+    font-size: 12px;
+    line-height: 1.6;
+    max-width: 350px;
+    color: var(--light);
+}
+.btn {
+    display: inline-block;
+    background: var(--pink);
+    color: #1b1024;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+.btn:hover { background: white; }
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section-head h2 {
+    font-size: 19px;
+    margin: 0;
+}
+.section-head span {
+    font-size: 10px;
+    color: var(--pink);
+}
+.events {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+.event {
+    background: var(--panel);
+    border-radius: 9px;
+    padding: 9px;
+    min-width: 0;
+}
+.event img {
+    width: 100%;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.event h3 {
+    font-size: 14px;
+    margin: 10px 0 6px;
+}
+.event p {
+    color: var(--light);
+    font-size: 10px;
+    line-height: 1.5;
+    margin: 0;
+}
+.banner {
+    background: var(--purple);
+    border-left: 4px solid var(--pink);
+    border-radius: 6px;
+    padding: 15px;
+}
+.banner h2 {
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+.banner p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: var(--light);
+    margin: 0;
+}
+.schedule {
+    background: var(--panel);
+    padding: 14px;
+    border-radius: 8px;
+}
+.schedule h2 {
+    font-size: 17px;
+    margin: 0 0 12px;
+}
+.schedule-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+.schedule-grid div {
+    padding: 10px;
+    border-bottom: 1px solid #4b365e;
+    font-size: 11px;
+}
+.schedule-grid .heading {
+    color: var(--pink);
+    font-weight: bold;
+}
+.bottom {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: #2e1c40;
+    padding: 18px;
+    border-radius: 8px;
+}
+.bottom h2 {
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+.bottom p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: var(--light);
+    margin: 0;
+}
+.bottom .btn { flex-shrink: 0; }
+@media screen and (max-width: 900px) {
+    .page {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+    }
+    .events { grid-template-columns: repeat(2, 1fr); }
+}
+@media screen and (max-width: 550px) {
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .hero h1 { font-size: 30px; }
+    .hero-content { padding: 17px; }
+    .events { grid-template-columns: 1fr; }
+    .event img { height: 160px; }
+    .bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .schedule-grid div {
+        font-size: 9px;
+        padding: 7px;
+    }
+}
+@media print {
+    body { background: white; }
+    .page {
+        margin: 0;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<header id="home">
+    <div class="logo">CAMPUS <span>BEATS.</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#schedule">Schedule</a>
+    </nav>
+</header>
+<section class="hero">
+    <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=1100" alt="Live music festival">
+    <div class="hero-content">
+        <span class="eyebrow">CULTURAL FESTIVAL / 2026</span>
+        <h1>FEEL<br>THE BEAT.</h1>
+        <p>Enjoy music, dance and great campus moments.</p>
+        <div><a href="#events" class="btn">EXPLORE FESTIVAL</a></div>
+    </div>
+</section>
+<div class="section-head" id="events">
+    <h2>Festival Highlights</h2>
+    <span>LIVE • CREATE • CELEBRATE</span>
+</div>
+<section class="events">
+    <article class="event">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500" alt="Live band">
+        <h3>Live Music</h3>
+        <p>Feel the energy of live performances.</p>
+    </article>
+    <article class="event">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=500" alt="Dance performance">
+        <h3>Dance Battle</h3>
+        <p>Creative dance and energetic stage acts.</p>
+    </article>
+    <article class="event">
+        <img src="https://images.unsplash.com/photo-1571266028243-d220c9b3b157?w=500" alt="DJ performance">
+        <h3>DJ Night</h3>
+        <p>Music, lights and a lively atmosphere.</p>
+    </article>
+</section>
+<section class="banner">
+    <h2>One Campus. Endless Talent.</h2>
+    <p>Campus Beats is a sample college festival page that shows student creativity and responsive web design.</p>
+</section>
+<section class="schedule" id="schedule">
+    <h2>Festival Schedule</h2>
+    <div class="schedule-grid">
+        <div class="heading">TIME</div>
+        <div class="heading">EVENT</div>
+        <div class="heading">STAGE</div>
+        <div>10:00 AM</div>
+        <div>Opening Ceremony</div>
+        <div>Main</div>
+        <div>12:00 PM</div>
